@@ -106,7 +106,7 @@ AI Service 🚀
 
 ## 📚 Education
 
-🎓 **경호학 전공**
+🎓 **용인대학교 경호학 전공**
 
 💻 **AI Orchestration Bootcamp**
 
