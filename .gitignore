@@ -1,5 +1,40 @@
+# Python virtual environment (가상환경)
 .venv/
+venv/
+env/
+
+# Python cache files (캐시 파일)
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints (자동 저장 체크포인트)
 .ipynb_checkpoints/
+
+# VS Code settings (VS Code 개인 설정)
 .vscode/
+
+# Environment variables / secrets (환경 변수 / 비밀값)
+.env
+.env.*
+!.env.example
+
+# Python build files (빌드 파일)
+build/
+dist/
+*.egg-info/
+
+# Test / coverage cache (테스트 캐시)
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS generated files (운영체제 자동 생성 파일)
+.DS_Store
+Thumbs.db
+
+# api 키를 쓰게 된다면
+.env
+.env.*
+!.env.example
